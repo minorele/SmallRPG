@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a8a4da153059983488d9660b77347ae3
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - mybag: {fileID: 11400000, guid: f30d645e562ac4c42805eb7830922e9c, type: 2}
+  - slotGrid: {fileID: 8021964619922285701, guid: e271b860015562f479860a21d18202e2, type: 3}
+  - emptySlot: {fileID: 7374116696814519159, guid: 5b69a3881180bf84fb6029f65c5fe570, type: 3}
+  - itemInfo: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
